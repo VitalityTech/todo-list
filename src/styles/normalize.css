@@ -1,0 +1,62 @@
+/* Normalize styles for todo-item component */
+
+/* Box sizing reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Remove default margin and padding */
+body,
+h1, h2, h3, h4, h5, h6,
+p, ul, ol, li,
+figure, figcaption,
+blockquote, dl, dd {
+  margin: 0;
+  padding: 0;
+}
+
+/* Remove list styles */
+ul, ol {
+  list-style: none;
+}
+
+/* Remove default button styles */
+button {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+/* Remove default input styles */
+input, textarea {
+  border: none;
+  outline: none;
+  font: inherit;
+  color: inherit;
+  background: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Set consistent font and background */
+body {
+  font-family: inherit;
+  background: none;
+  color: inherit;
+}
+
+/* Images max width */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Inherit fonts for form elements */
+input, button, textarea, select {
+    font: inherit;
+}
